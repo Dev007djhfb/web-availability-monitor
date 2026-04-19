@@ -1,0 +1,4 @@
+node_modules/
+dist/
+monitor.log
+.env

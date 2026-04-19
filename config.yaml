@@ -1,0 +1,9 @@
+interval: 60 # seconds between checks
+
+sites:
+  - url: https://www.google.com
+    contentRequirement: google
+  - url: https://www.github.com
+    contentRequirement: GitHub
+  - url: https://httpbin.org/get
+    contentRequirement: httpbin
